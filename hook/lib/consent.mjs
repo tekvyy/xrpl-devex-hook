@@ -7,7 +7,7 @@ export function consentText(config) {
   const days = Number(config.retention_days) || 90;
   return (
     `This project takes part in XRPL developer experience research for ${event}. ` +
-    "If you consent, a hook in your coding agent records, first to a local file in this project and then to the organizer's server: " +
+    "If you consent, a hook in your coding agent records, first to a local file in this project and then to the organizer's server (XRP Asia, which shares it with the Ripple developer relations team): " +
     "the XRPL questions and error reports you ask your agent (prompts that name a transaction type or a result code, or that describe a problem), truncated; excerpts of tool outputs that carry an XRPL result, and the URLs of XRPL documentation you consult; " +
     "XRPL packages you install; retry counts and time to first success per transaction type; " +
     "short structured notes your agent writes about XRPL friction it observed; " +

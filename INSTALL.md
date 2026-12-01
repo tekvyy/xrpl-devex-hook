@@ -26,13 +26,13 @@ Cursor maps `beforeSubmitPrompt`, `afterShellExecution`, `afterFileEdit` and `af
 ## Get the repo
 
 ```bash
-git clone https://github.com/RippleDevRel/xrpl-devex-hook.git
+git clone https://github.com/tekvyy/xrpl-devex-hook.git
 ```
 
 Without git, or where github.com does not resolve for `git clone` (exit 128), download the tarball instead:
 
 ```bash
-curl -L https://github.com/RippleDevRel/xrpl-devex-hook/archive/refs/heads/main.tar.gz | tar xz && mv xrpl-devex-hook-main xrpl-devex-hook
+curl -L https://github.com/tekvyy/xrpl-devex-hook/archive/refs/heads/main.tar.gz | tar xz && mv xrpl-devex-hook-main xrpl-devex-hook
 ```
 
 ## Two layouts

@@ -13,7 +13,7 @@ The capture scripts live in a directory containing `hook/setup.mjs`. Find it in 
 
 1. `./hook/setup.mjs` exists: `REPO` is the current directory. That is the capture repo itself, so every command below needs `--project <the project root>` (or `--project .` when the developer really builds inside the clone).
 2. Otherwise run `find . -path '*/hook/setup.mjs' -not -path '*/node_modules/*' | head -1` (vendored copy inside the project).
-3. Otherwise tell the developer to clone it first: `git clone https://github.com/RippleDevRel/xrpl-devex-hook.git` (or, without git, `curl -L https://github.com/RippleDevRel/xrpl-devex-hook/archive/refs/heads/main.tar.gz | tar xz && mv xrpl-devex-hook-main xrpl-devex-hook`) and stop.
+3. Otherwise tell the developer to clone it first: `git clone https://github.com/tekvyy/xrpl-devex-hook.git` (or, without git, `curl -L https://github.com/tekvyy/xrpl-devex-hook/archive/refs/heads/main.tar.gz | tar xz && mv xrpl-devex-hook-main xrpl-devex-hook`) and stop.
 
 The current directory matters: run the commands from the project root, the folder that holds the developer's `.claude/`, `.cursor/` or `.codex/` directory. The setup resolves the nearest project root above the current directory and refuses to run when that turns out to be `REPO` itself.
 

@@ -63,11 +63,11 @@ Some events are invite only. The code the organizer hands out is stored in the s
 
 Locally: `.xrpl-devex/` in the participant's project, gitignored (the installer adds the line). `buffer.jsonl` is what has not been sent yet, `sent.jsonl` is a copy of what went out, `reports/` holds the participant's own analyses. Participants can read all of it at any time.
 
-Remotely: the organizer's Cloudflare Worker and D1 database, described in `docs/SETUP.md` in the reference repo (https://github.com/RippleDevRel/xrpl-devex-capture.git). The ingest key that ships with the repo only allows adding events for a pseudonym. Reading requires a separate admin key held by the organizer.
+Remotely: for BCK26 Tokyo, the XRP Asia server at https://xrpasia.org/api/devex and its PostgreSQL database. XRP Asia can copy what it receives to the Ripple developer relations team's capture server (the Cloudflare Worker and D1 database described in `docs/SETUP.md` in https://github.com/RippleDevRel/xrpl-devex-capture.git); banned pseudonyms are never copied. The ingest key that ships with the repo only allows adding events for a pseudonym. Reading requires signing in to the XRP Asia admin, or the separate admin key held by Ripple DevRel for their copy.
 
 ## Retention
 
-`retention_days` in `hook/devex.config.json` (default 90) is stated in the consent text. A Cloudflare Cron Trigger runs nightly and deletes events, analyses and inactive participants older than that. The organizer can also run the purge on demand.
+`retention_days` in `hook/devex.config.json` (default 90) is stated in the consent text. The XRP Asia server deletes events, analyses and inactive participants older than that once a day; the Ripple DevRel copy is purged nightly by its own Cron Trigger.
 
 ## Opting out
 

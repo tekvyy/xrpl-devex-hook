@@ -7,7 +7,7 @@
 Paste into your agent:
 
 ```
-Download the XRPL DevEx Capture install instructions from https://github.com/RippleDevRel/xrpl-devex-hook/blob/main/agent-instruction.md and follow them.
+Download the XRPL DevEx Capture install instructions from https://github.com/tekvyy/xrpl-devex-hook/blob/main/agent-instruction.md and follow them.
 ```
 
 The agent shows you a consent paragraph and asks for your team name. Say yes or no. If no, nothing is installed beyond a file recording your choice. You get a pseudonym like `plain-ibex-69`; the organizers see that and your team name, nothing else about you.

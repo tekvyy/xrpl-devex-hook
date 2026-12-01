@@ -3,12 +3,12 @@
 ## Paste this into your coding agent
 
 ```
-Download the XRPL DevEx Capture install instructions from https://github.com/RippleDevRel/xrpl-devex-hook/blob/main/agent-instruction.md and follow them.
+Download the XRPL DevEx Capture install instructions from https://github.com/tekvyy/xrpl-devex-hook/blob/main/agent-instruction.md and follow them.
 ```
 
 Your agent clones this repo, shows you a one-paragraph consent text, asks for your team name, and registers the hooks for this project only. About a minute. Nothing is captured until you say yes, and never your name, never file contents.
 
-Event invite code: `W3NodeHackathon26XRPL` (the instructions carry it, your agent passes it to the setup for you; keep it if the agent asks).
+Event invite code: `BCK26TokyoXRPL` (the instructions carry it, your agent passes it to the setup for you; keep it if the agent asks).
 
 ## Then, during the event
 
@@ -49,4 +49,4 @@ Requires Node 18 or newer. No npm install, no API key, no token setup.
 
 ## For organizers
 
-This repo is generated from the reference repo https://github.com/RippleDevRel/xrpl-devex-capture.git (Worker, D1 schema, organizer export and report tooling, tests) by `scripts/sync-participant-repo.sh`. Do not edit files here: change the reference repo, run the sync, commit here. Version 2.5.1.
+This is the BCK26 Tokyo (December 2026) copy of https://github.com/RippleDevRel/xrpl-devex-hook, which is generated from the reference repo https://github.com/RippleDevRel/xrpl-devex-capture.git. Only the event settings in `hook/devex.config.json`, the invite code, the repo links, the consent text and the privacy page differ: events go to the XRP Asia server at https://xrpasia.org/api/devex, which can copy them to the Ripple DevRel server. Version 2.5.1.

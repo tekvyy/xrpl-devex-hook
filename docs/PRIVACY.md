@@ -67,7 +67,7 @@ Remotely: for BCK26 Tokyo, the XRP Asia server at https://xrpasia.org/api/devex 
 
 ## Retention
 
-`retention_days` in `hook/devex.config.json` (default 90) is stated in the consent text. The XRP Asia server deletes events, analyses and inactive participants older than that once a day; the Ripple DevRel copy is purged nightly by its own Cron Trigger.
+`retention_days` in `hook/devex.config.json` (default 90) is stated in the consent text. The XRP Asia server does not delete anything automatically; the organizer removes data by hand, and on request for a pseudonym. The Ripple DevRel copy is purged nightly by its own Cron Trigger.
 
 ## Opting out
 

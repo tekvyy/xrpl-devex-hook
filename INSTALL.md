@@ -198,7 +198,7 @@ In your agent, type `/xrpl-status`, then `/xrpl-feedback the devnet faucet is sl
 
 | key | default | meaning |
 |---|---|---|
-| `retention_days` | 90 | stated in the consent text; enforced server side |
+| `retention_days` | 90 | stated in the consent text; the XRP Asia server does not delete automatically |
 | `flush_max_batch` | 10 | flush on `Stop` when the buffer reaches this many events |
 | `flush_max_age_seconds` | 60 | or when the oldest buffered event is older than this, so the organizer's feed lags one turn at most |
 | `flush_timeout_seconds` | 3 | hard timeout per network call |
